@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "status": "released",
-  "versionName": "1.6.8",
-  "versionCode": 16,
-  "apkUrl": "https://github.com/an19985/WiFiPro-Releases/releases/download/v1.6.8/WiFiPro.apk",
-  "sha256": "3b53d22085ae0915e2a3d605c3dc11261fccbc8e8f5e3a5b407a80d235b5e070"
+  "versionName": "1.6.9",
+  "versionCode": 17,
+  "apkUrl": "https://github.com/an19985/WiFiPro-Releases/releases/download/v1.6.9/WiFiPro.apk",
+  "sha256": "f60005963b5a2123bb894f41f825bc2fd088414e9a4c7d1c596b7dfc5b8706c9"
 }
